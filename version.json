@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "fecha": "2026-12-03",
-  "archivo": "RadioCases-2.0.1-instalador.exe",
-  "sha256": "2fee9d308379a9c4c06696b67e2d4dd57955375fec98cf89ce6c98de45405fa7",
-  "tamano": 51591404,
-  "notas": "Revisión general: el Asistente IA vuelve a abrir; la versión definitiva no entrega archivos antiguos; más control de datos sensibles antes de la IA; los casos no usados al registrar un examen quedan libres; mensajes sin jerga; sugerencia de figuras de capítulo mejorada; arranque más rápido sin internet."
+  "archivo": "RadioCases-2.0.2-instalador.exe",
+  "sha256": "e8508310f38dc5e34f2625e099c6ed6ea72acf518867f43aa5a1a6160a93a41d",
+  "tamano": 51591856,
+  "notas": "La app revisa si hay versión nueva cada vez que se abre (si dice que no, no insiste con esa versión por 20 horas). El pie de la app muestra la versión instalada."
 }
