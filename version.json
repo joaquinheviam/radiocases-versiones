@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "fecha": "2026-12-03",
   "archivo": "RadioCases-2.0.0-instalador.exe",
-  "sha256": "cca7422e178e9cb811b0aba7cbd615f81faf8e40f605d583c7b7420121a66cee",
-  "tamano": 46784801,
-  "notas": ""
+  "sha256": "3a65ce122bc41acd2e73a7722edce4b1865423a4cbcb5887764f295b6439c4b5",
+  "tamano": 51642311,
+  "notas": "Primera versión instalable: ventana propia con el logo en la barra de tareas, programa separado de los datos, actualización automática verificada (sha256), Ayuda con temas y preguntas frecuentes, y burbujas «?» en los botones de efecto no evidente."
 }
