@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
-  "fecha": "2026-12-03",
-  "archivo": "RadioCases-2.0.2-instalador.exe",
-  "sha256": "e8508310f38dc5e34f2625e099c6ed6ea72acf518867f43aa5a1a6160a93a41d",
-  "tamano": 51591856,
-  "notas": "La app revisa si hay versión nueva cada vez que se abre (si dice que no, no insiste con esa versión por 20 horas). El pie de la app muestra la versión instalada."
+  "version": "2.2.0",
+  "fecha": "2026-12-10",
+  "archivo": "RadioCases-2.2.0-instalador.exe",
+  "sha256": "77d0cbdad9c8acd0230dcb48a866004f007e56a995862154456df7d249255edd",
+  "tamano": 61626017,
+  "notas": "Novedades: Jeopardy de repaso con editor dentro del juego; creador de pósters para congreso (digital o impreso, perfiles de congreso, PPTX y PDF); códigos de acceso; botón «Reportar o sugerir»; programa propio por unidad; correcciones de la revisión general."
 }
