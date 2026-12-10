@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "fecha": "2026-12-10",
-  "archivo": "RadioCases-2.2.0-instalador.exe",
-  "sha256": "77d0cbdad9c8acd0230dcb48a866004f007e56a995862154456df7d249255edd",
-  "tamano": 61626017,
-  "notas": "Novedades: Jeopardy de repaso con editor dentro del juego; creador de pósters para congreso (digital o impreso, perfiles de congreso, PPTX y PDF); códigos de acceso; botón «Reportar o sugerir»; programa propio por unidad; correcciones de la revisión general."
+  "archivo": "RadioCases-2.2.1-instalador.exe",
+  "sha256": "028a97eeddc2231c15934b2d94c04bf00c628fb4590e0719d8844c0eb9d2a4c5",
+  "tamano": 61623805,
+  "notas": "Jeopardy de repaso, pósters para congreso, códigos de acceso y prueba escrita de fin de año con la plantilla oficial (preguntas 1 a 4 por caso)."
 }
