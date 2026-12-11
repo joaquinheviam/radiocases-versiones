@@ -1,8 +1,8 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "fecha": "2026-12-10",
-  "archivo": "RadioCases-2.4.0-instalador.exe",
-  "sha256": "8be10b5841ee0ec92479918367d41e11fb9bfe4da71a40a36894695e6c9b5c46",
-  "tamano": 125922217,
-  "notas": "Versión en inglés (instalador y app). Perfiles Docente UC y general: la edición general parte en blanco y el Paquete UC se carga aparte en ⚙ Configuración. Importar estilos desde una plantilla PowerPoint. Planes de 1 año, 5 años o ilimitado (Mercado Pago o PayPal). Términos de uso 1.3 (se vuelven a aceptar)."
+  "archivo": "RadioCases-2.5.0-instalador.exe",
+  "sha256": "8df6087d37201b8e24543e5e8534734fe6f23b0ef71c5c108cb12b2cfd86de87",
+  "tamano": 125961042,
+  "notas": "Botón «Cambiar código» (⚙ Configuración → Acceso y pantalla de acceso). Versión demo de 5 días a solicitud. Correo de contacto radiocases@radiocalc.app. Estilos del Paquete UC con nombre en inglés y biblioteca traducida. Mejoras de seguridad del código de acceso. Términos de uso 1.4 (se vuelven a aceptar)."
 }
