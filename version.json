@@ -1,8 +1,8 @@
 {
-  "version": "2.5.0",
-  "fecha": "2026-12-10",
-  "archivo": "RadioCases-2.5.0-instalador.exe",
-  "sha256": "8df6087d37201b8e24543e5e8534734fe6f23b0ef71c5c108cb12b2cfd86de87",
-  "tamano": 125961042,
-  "notas": "Botón «Cambiar código» (⚙ Configuración → Acceso y pantalla de acceso). Versión demo de 5 días a solicitud. Correo de contacto radiocases@radiocalc.app. Estilos del Paquete UC con nombre en inglés y biblioteca traducida. Mejoras de seguridad del código de acceso. Términos de uso 1.4 (se vuelven a aceptar)."
+  "version": "2.6.0",
+  "fecha": "2026-12-30",
+  "archivo": "RadioCases-2.6.0-instalador.exe",
+  "sha256": "98d7c1bac0cc1bd64063be5e77f1646d7e40897a8d309dab4eb6c1d0c0f5890f",
+  "tamano": 125966357,
+  "notas": "Nueva fuente «Planilla de comité» en Cargar casos (oncología torácica, lesiones focales…): asignas las columnas una vez y la app recuerda el formato. La carga ahora muestra «Cargando…» con los segundos."
 }
