@@ -1,8 +1,8 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "fecha": "2026-12-30",
-  "archivo": "RadioCases-2.6.0-instalador.exe",
-  "sha256": "98d7c1bac0cc1bd64063be5e77f1646d7e40897a8d309dab4eb6c1d0c0f5890f",
-  "tamano": 125966357,
-  "notas": "Nueva fuente «Planilla de comité» en Cargar casos (oncología torácica, lesiones focales…): asignas las columnas una vez y la app recuerda el formato. La carga ahora muestra «Cargando…» con los segundos."
+  "archivo": "RadioCases-2.6.1-instalador.exe",
+  "sha256": "3432494f21fd21078fc5fbcf493f9c1e1456c8e65994a0652f6da781b7d71be9",
+  "tamano": 125958948,
+  "notas": "Planillas de comité: reconoce solas las columnas Diagnóstico, Biopsia, TNM, Etapa, Motivo y Recomendación (se pueden buscar en el banco) y trae una planilla modelo. Funciona con Excel de varias hojas. Carga con «Cargando…»."
 }
