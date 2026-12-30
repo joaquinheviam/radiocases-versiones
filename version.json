@@ -1,8 +1,8 @@
 {
-  "version": "2.6.4",
+  "version": "2.6.5",
   "fecha": "2026-12-30",
-  "archivo": "RadioCases-2.6.4-instalador.exe",
-  "sha256": "fcf0f9017d80d0a23039689d0ea6dbe1678d3737ee222321f7a1aecccbfd2aab",
-  "tamano": 125989001,
-  "notas": "Anonimizado más estricto: detecta RUT pegado a letras y tapa usuarios y claves escritos en el texto. Incluye ejemplos de datos en la pantalla de columnas, hojas sin títulos, corrección de planillas ya cargadas y el arreglo de la planilla modelo de comité."
+  "archivo": "RadioCases-2.6.5-instalador.exe",
+  "sha256": "72aafde9cc967811391dc8feeb2c9590924ace8a275628b520b64863b097a7f1",
+  "tamano": 125990305,
+  "notas": "Examen oral: ahora acepta de 1 a 10 casos por sesión (antes 4 a 10) y avisa si hay menos de 1 caso cada 2 residentes. MEO, prueba y prueba anual siguen igual."
 }
