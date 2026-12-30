@@ -1,8 +1,8 @@
 {
-  "version": "2.6.3",
+  "version": "2.6.4",
   "fecha": "2026-12-30",
-  "archivo": "RadioCases-2.6.3-instalador.exe",
-  "sha256": "f8d3006c8e355bab7585dfa6fb28430fa481630f79d9eb99caac0124b4dc0572",
-  "tamano": 125979012,
-  "notas": "Planillas de comité: cada columna muestra un ejemplo de sus datos (nombres, RUT y fichas ocultos), también las hojas sin títulos; volver a subir una planilla o guardar sus columnas corrige los casos ya cargados con columnas mal asignadas; arregla el botón de la planilla modelo."
+  "archivo": "RadioCases-2.6.4-instalador.exe",
+  "sha256": "fcf0f9017d80d0a23039689d0ea6dbe1678d3737ee222321f7a1aecccbfd2aab",
+  "tamano": 125989001,
+  "notas": "Anonimizado más estricto: detecta RUT pegado a letras y tapa usuarios y claves escritos en el texto. Incluye ejemplos de datos en la pantalla de columnas, hojas sin títulos, corrección de planillas ya cargadas y el arreglo de la planilla modelo de comité."
 }
