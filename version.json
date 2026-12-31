@@ -1,8 +1,8 @@
 {
-  "version": "2.6.5",
+  "version": "2.6.6",
   "fecha": "2026-12-30",
-  "archivo": "RadioCases-2.6.5-instalador.exe",
-  "sha256": "72aafde9cc967811391dc8feeb2c9590924ace8a275628b520b64863b097a7f1",
-  "tamano": 125990305,
-  "notas": "Examen oral: ahora acepta de 1 a 10 casos por sesión (antes 4 a 10) y avisa si hay menos de 1 caso cada 2 residentes. MEO, prueba y prueba anual siguen igual."
+  "archivo": "RadioCases-2.6.6-instalador.exe",
+  "sha256": "03dc57265fe7b8ec49fedfb3f3ff074a586a2223ec09f2f60a5d23b8b8b5b2f9",
+  "tamano": 125993991,
+  "notas": "Botón «Agregar otro caso al examen» en la pantalla de cada examen (suma el caso al PPT de trabajo sin tocar lo ya pegado) y al crear un examen."
 }
